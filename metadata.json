@@ -1,0 +1,6 @@
+{
+  "name": "모먼트팟 (MomentPot)",
+  "description": "팔로워 0명, 좋아요 눈치 0%. 찐친 위젯과 2~4시간 뒤 사라지는 동네 취향 번개 커뮤니티.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
